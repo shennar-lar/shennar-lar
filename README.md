@@ -7,11 +7,12 @@ Passionate about building scalable UI and API test automation frameworks, elimin
 
 ### 🛠 Technical Skillset
 
-- **Languages:** Java, SQL (PostgreSQL, MySQL), HTML/CSS
-- **UI & Mobile Automation:** Selenium WebDriver 4, TestNG, Cucumber (BDD), Appium, Page Object Model (POM)
-- **API & Backend Testing:** REST Assured, Postman, JSON Schema Validation, Database Verification
-- **Build & CI/CD:** Gradle, Maven, Git, GitHub Actions
-- **Domain Specialization:** EdTech Platforms, Learning Management Systems (LMS), Educational Workflows
+• Languages: Java, Python, SQL (PostgreSQL, MySQL), HTML/CSS
+• AI & Agentic QA: LLM API Integration (Google GenAI, OpenAI), Autonomous PR Gatekeepers, AI Test Generation & Edge-Case Analysis
+• UI & Mobile Automation: Selenium WebDriver 4, TestNG, Cucumber (BDD), Appium, Page Object Model (POM)
+• API & Backend Testing: REST Assured, Postman, JSON Schema Validation, Database Verification
+• Build & CI/CD: GitHub Actions (Custom Workflows & AI Gates), Gradle, Maven, Git
+• Domain Specialization: EdTech Platforms, Learning Management Systems (LMS), Educational Workflows
 
 ---
 
